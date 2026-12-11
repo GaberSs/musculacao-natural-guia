@@ -14,13 +14,12 @@ the Brazilian market).
   queries).
 - **Light/dark theme toggle** built from scratch with CSS custom properties.
 - Sticky conversion bar, anchored navigation, long-form sectioned copy (modules,
-  offer, FAQ) and a checkout call-to-action.
+  offer, FAQ).
 
 ## Structure
 
 Single self-contained file — `index.html` — with styles in a `<style>` block and
-a small amount of vanilla JS for the theme toggle and sticky bar. The checkout
-button points to an external payment provider (Kiwify).
+a small amount of vanilla JS for the theme toggle and sticky bar.
 
-> Note: this page carries live marketing/analytics tags and a working checkout
-> link, since it's the real published page — not a stripped mockup.
+> This is a portfolio demo: the real checkout link and the marketing/analytics
+> tags have been removed, so the call-to-action buttons are inert.

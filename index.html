@@ -17,43 +17,15 @@
      ============================================================ -->
 <script>
 window.MN = {
-  checkout:   'https://pay.kiwify.com.br/FxkQ8Xl',
+  checkout:   '#oferta',
   precoCheio: 59.90,                         // preço depois da promoção
   precoPromo: 29.90,                         // preço de lançamento
-  fimPromo:   '2026-10-31T23:59:59-03:00',   // quando a promoção acaba (horário de Brasília)
-  metaPixelId: '',                           // ex.: '123456789012345'  (Gerenciador de Eventos da Meta)
-  clarityId:   ''                            // ex.: 'k3x9abcd12'       (clarity.microsoft.com)
+  fimPromo:   '2026-10-31T23:59:59-03:00'    // quando a promoção acaba (horário de Brasília)
 };
 window.MN.promoAtiva = Date.now() < new Date(window.MN.fimPromo).getTime();
 window.MN.precoAtual = window.MN.promoAtiva ? window.MN.precoPromo : window.MN.precoCheio;
 </script>
 
-<!-- Métricas: só carregam quando o ID está preenchido acima -->
-<script>
-(function(){
-  var C = window.MN;
-  // Microsoft Clarity — mapas de calor e gravações de sessão
-  if (C.clarityId) {
-    (function(c,l,a,r,i,t,y){
-      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", C.clarityId);
-  }
-  // Pixel da Meta — PageView, ViewContent e InitiateCheckout
-  if (C.metaPixelId) {
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', C.metaPixelId);
-    fbq('track', 'PageView');
-  }
-})();
-</script>
 <style>
 /* ============================================================
    TOKENS
@@ -1155,7 +1127,7 @@ body.light .device-screen{ background:linear-gradient(155deg,#0e1724,#060a10); }
 <!-- ============================================================
      FAIXA DE LANÇAMENTO (some sozinha quando a promoção acaba)
      ============================================================ -->
-<a class="promo-bar" href="https://pay.kiwify.com.br/FxkQ8Xl" data-local="faixa_topo" data-promo-only>
+<a class="promo-bar" href="#oferta" data-local="faixa_topo" data-promo-only>
   <span class="pb-long">🔥 Preço de lançamento: <s>R$&nbsp;<span data-preco-cheio>59,90</span></s> por <b>R$&nbsp;<span data-preco>29,90</span></b> · termina em</span>
   <span class="pb-short">🔥 <b>50% OFF</b> de lançamento · termina em</span>
   <span class="pb-time" data-countdown-inline>--</span>
@@ -1171,7 +1143,7 @@ body.light .device-screen{ background:linear-gradient(155deg,#0e1724,#060a10); }
     <div class="nav-mark">Musculação <span>Natural</span></div>
     <div class="nav-actions">
       <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro e escuro">🌙</button>
-      <a href="https://pay.kiwify.com.br/FxkQ8Xl" class="btn btn-primary" data-local="menu">Quero o guia</a>
+      <a href="#oferta" class="btn btn-primary" data-local="menu">Quero o guia</a>
     </div>
   </div>
 </nav>
@@ -1186,7 +1158,7 @@ body.light .device-screen{ background:linear-gradient(155deg,#0e1724,#060a10); }
       <h1>Construa um físico mais musculoso e definido — sem depender de atalhos.</h1>
       <p class="hero-sub">Aprenda como treinamento, hipertrofia, alimentação e recuperação realmente se conectam para construir resultados naturais de forma consistente.</p>
       <div class="hero-actions">
-        <a href="https://pay.kiwify.com.br/FxkQ8Xl" class="btn btn-primary" data-local="hero">
+        <a href="#oferta" class="btn btn-primary" data-local="hero">
           <span>Quero o guia por R$&nbsp;<span data-preco>29,90</span></span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
@@ -1586,7 +1558,7 @@ body.light .device-screen{ background:linear-gradient(155deg,#0e1724,#060a10); }
         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Pagamento processado pela Kiwify</li>
       </ul>
 
-      <a href="https://pay.kiwify.com.br/FxkQ8Xl" class="btn btn-primary btn-block btn-buy" data-local="oferta" id="offerBtn"><span>Quero o guia por R$&nbsp;<span data-preco>29,90</span></span></a>
+      <a href="#oferta" class="btn btn-primary btn-block btn-buy" data-local="oferta" id="offerBtn"><span>Quero o guia por R$&nbsp;<span data-preco>29,90</span></span></a>
       <div class="trust-row">
         <span>⚡ Acesso imediato</span><span>🛡️ Garantia de 7 dias</span><span>🔒 Compra segura pela Kiwify</span>
       </div>
@@ -1667,7 +1639,7 @@ body.light .device-screen{ background:linear-gradient(155deg,#0e1724,#060a10); }
   <div class="container">
     <h2>Seu físico não muda por acaso.</h2>
     <p>Entenda o processo. Treine com propósito. Alimente-se melhor. Recupere-se. Evolua.</p>
-    <a href="https://pay.kiwify.com.br/FxkQ8Xl" class="btn btn-primary btn-buy" data-local="final">
+    <a href="#oferta" class="btn btn-primary btn-buy" data-local="final">
       <span>Quero o guia por R$&nbsp;<span data-preco>29,90</span></span>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
@@ -1682,7 +1654,7 @@ body.light .device-screen{ background:linear-gradient(155deg,#0e1724,#060a10); }
   <div class="container footer-row">
     <div class="footer-mark">Musculação <span>Natural</span></div>
     <p class="footer-note">Material educacional. Não substitui orientação de profissional de educação física ou nutricionista.</p>
-    <p class="footer-privacy">Esta página usa ferramentas de medição (Meta Pixel e Microsoft Clarity) para entender como ela é usada e melhorar os anúncios.</p>
+    <p class="footer-privacy">Página de demonstração para portfólio.</p>
   </div>
 </footer>
 
@@ -1695,7 +1667,7 @@ body.light .device-screen{ background:linear-gradient(155deg,#0e1724,#060a10); }
     <span class="new">R$&nbsp;<span data-preco>29,90</span></span>
     <span class="tag" data-promo-only>⏳ <span data-countdown-inline>--</span></span>
   </div>
-  <a href="https://pay.kiwify.com.br/FxkQ8Xl" class="btn btn-primary" data-local="barra_celular">Comprar agora</a>
+  <a href="#oferta" class="btn btn-primary" data-local="barra_celular">Comprar agora</a>
 </div>
 
 <script>
